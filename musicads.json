@@ -24,10 +24,10 @@
 
       "AdPlacement": {
         
-        "AdMobBanner"         : "ca-app-pub-6953444308306842/3355765923",
-        "AdMobInterstitial"   : "ca-app-pub-6953444308306842/9260925226",
-        "AdMobNative"         : "ca-app-pub-6953444308306842/3411606245",
-        "AdMobOpenAd"         : "ca-app-pub-6953444308306842/4613007275",
+        "AdMobBanner"         : "ca-app-pub-6953444308306842/33557659230",
+        "AdMobInterstitial"   : "ca-app-pub-6953444308306842/92609252260",
+        "AdMobNative"         : "ca-app-pub-6953444308306842/34116062450",
+        "AdMobOpenAd"         : "ca-app-pub-6953444308306842/46130072750",
         
         "FacebookBanner"      : "IMG_16_9_APP_INSTALL#692961278482629_692963411815749",
         "FacebookInterstitial": "IMG_16_9_APP_INSTALL#692961278482629_692963491815741",
